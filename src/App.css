@@ -1,0 +1,1400 @@
+
+/* Navbar */
+.navbar {
+  height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+  background: white;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #12345a;
+  font-size: 21px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #334155;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(120deg, #102b50, #1e4c82);
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 850px;
+  margin: auto;
+}
+
+.tag, .small-heading {
+  color: #60a5fa;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 54px);
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: #60a5fa;
+}
+
+.hero p {
+  color: #dbeafe;
+  font-size: 17px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 9px 10px 9px 18px;
+  border-radius: 10px;
+  margin: 35px auto 20px;
+  max-width: 650px;
+  color: #64748b;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+.search-box button {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 13px 23px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.hero-note {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+/* General sections */
+.section {
+  padding: 75px 8%;
+}
+
+.section-heading {
+  margin-bottom: 30px;
+}
+
+.section-heading h2,
+.contribute h2 {
+  color: #17375e;
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.section-heading p,
+.contribute p {
+  color: #64748b;
+}
+
+/* Branch cards */
+.branch-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.branch-card {
+  background: white;
+  border: 1px solid #e5eaf1;
+  padding: 25px;
+  border-radius: 12px;
+  transition: 0.2s;
+}
+
+.branch-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px #0f172a12;
+}
+
+.branch-icon {
+  background: #eff6ff;
+  color: #2563eb;
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+}
+
+.branch-card h3 {
+  color: #17375e;
+  margin-bottom: 5px;
+}
+
+.branch-card p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.branch-card a {
+  color: #2563eb;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 20px;
+}
+
+/* Papers */
+.papers-section {
+  background: #f8fafc;
+}
+
+.papers-list {
+  display: grid;
+  gap: 15px;
+}
+
+.paper-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: white;
+  padding: 20px;
+  border: 1px solid #e5eaf1;
+  border-radius: 10px;
+}
+
+.pdf-icon {
+  color: #dc2626;
+  background: #fef2f2;
+  padding: 13px;
+  border-radius: 9px;
+}
+
+.paper-info {
+  flex: 1;
+}
+
+.paper-info h3 {
+  color: #17375e;
+  margin: 0 0 6px;
+}
+
+.paper-info p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+}
+
+.pdf-label {
+  color: #dc2626;
+  background: #fef2f2;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.no-results {
+  color: #64748b;
+}
+
+/* Contribute */
+.contribute {
+  margin: 65px 8%;
+  padding: 45px;
+  border-radius: 15px;
+  background: #eff6ff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+}
+
+.contribute-btn {
+  background: #2563eb;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 8px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+/* Footer */
+footer {
+  background: #102b50;
+  color: white;
+  padding: 35px 8%;
+  text-align: center;
+}
+
+footer p {
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+    background: none;
+    border: none;
+    color: #17375e;
+    cursor: pointer;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 75px;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 25px;
+    flex-direction: column;
+    z-index: 10;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .hero {
+    padding: 75px 20px;
+  }
+
+  .branch-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contribute {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .branch-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-box {
+    flex-wrap: wrap;
+  }
+
+  .search-box input {
+    width: 60%;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+
+  .paper-card {
+    gap: 10px;
+    padding: 13px;
+  }
+
+  .paper-info h3 {
+    font-size: 14px;
+  }
+
+  .paper-info p {
+    font-size: 11px;
+  }
+}
+
+
+/* Branch explore button */
+.explore-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  background: none;
+  border: none;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Paper filters */
+.filter-container {
+  display: flex;
+  align-items: end;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+  padding: 22px;
+  background: white;
+  border: 1px solid #e5eaf1;
+  border-radius: 12px;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex: 1;
+  min-width: 180px;
+}
+
+.filter-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #17375e;
+}
+
+.filter-group select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+  color: #334155;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.reset-btn {
+  padding: 12px 20px;
+  background: #eff6ff;
+  color: #2563eb;
+  border: none;
+  border-radius: 7px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.demo-label {
+  display: block;
+  color: #b45309;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.no-results {
+  background: white;
+  padding: 40px;
+  text-align: center;
+  border-radius: 10px;
+  color: #64748b;
+}
+
+.no-results h3 {
+  color: #17375e;
+  margin: 12px 0;
+}
+
+@media (max-width: 600px) {
+  .filter-container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-group {
+    width: 100%;
+  }
+}
+
+/* ADMIN DASHBOARD */
+
+.admin-dashboard {
+  max-width: 850px;
+  margin: 60px auto;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.admin-dashboard h1 {
+  color: #102a56;
+  margin-bottom: 10px;
+}
+
+.admin-dashboard h2 {
+  color: #102a56;
+  margin: 30px 0 20px;
+}
+
+.admin-dashboard form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-dashboard label {
+  font-weight: 600;
+  color: #263b59;
+}
+
+.admin-dashboard input,
+.admin-dashboard select {
+  padding: 12px;
+  border: 1px solid #d5dce8;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+}
+
+.admin-dashboard button {
+  background: #174ea6;
+  color: white;
+  border: none;
+  padding: 13px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.admin-dashboard button:hover {
+  background: #103b80;
+}
+
+.admin-dashboard button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .admin-dashboard {
+    margin: 20px;
+    padding: 22px;
+  }
+}
+/* DOWNLOAD PDF BUTTON */
+.download-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #174ea6;
+  color: white;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.download-btn:hover {
+  background: #103b80;
+  transform: translateY(-2px);
+}
+
+.paper-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+@media (max-width: 600px) {
+  .paper-card {
+    flex-wrap: wrap;
+  }
+
+  .download-btn {
+    width: 100%;
+  }
+}
+/* STUDY NOTES SECTION */
+
+#notes {
+  background: #f8fafc;
+}
+
+#notes .section-heading {
+  margin-bottom: 30px;
+}
+
+#notes .papers-list {
+  margin-top: 30px;
+}
+
+#notes .paper-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#notes .paper-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+#notes .download-btn {
+  cursor: pointer;
+}
+
+#notes .paper-info h3 {
+  margin-bottom: 8px;
+}
+
+#notes .paper-info p {
+  color: #64748b;
+  margin: 6px 0;
+}
+
+#notes .demo-label {
+  display: inline-block;
+  margin-top: 6px;
+}
+
+/* ================================
+   STUDENT AUTHENTICATION PAGE
+================================ */
+
+.student-auth-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc, #e0e7ff);
+  box-sizing: border-box;
+}
+
+.student-auth-card {
+  width: 100%;
+  max-width: 430px;
+  padding: 40px 35px;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 15px 45px rgba(15, 23, 42, 0.12);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.student-auth-card > svg {
+  color: #4f46e5;
+  margin-bottom: 15px;
+}
+
+.student-auth-card h2 {
+  font-size: 27px;
+  color: #172554;
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.student-auth-card > p {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 28px;
+}
+
+.student-auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.student-auth-card input {
+  width: 100%;
+  height: 48px;
+  padding: 0 15px;
+  border: 1px solid #dbe1ea;
+  border-radius: 9px;
+  font-size: 14px;
+  outline: none;
+  background: #f8fafc;
+  color: #1e293b;
+  box-sizing: border-box;
+  transition: 0.2s ease;
+}
+
+.student-auth-card input:focus {
+  border-color: #4f46e5;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.student-auth-card form button {
+  height: 49px;
+  border: none;
+  border-radius: 9px;
+  background: #4f46e5;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.student-auth-card form button:hover {
+  background: #3730a3;
+  transform: translateY(-1px);
+}
+
+.student-auth-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.student-auth-card .auth-toggle {
+  margin-top: 22px;
+  border: none;
+  background: transparent;
+  color: #4f46e5;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.student-auth-card .auth-toggle:hover {
+  text-decoration: underline;
+}
+
+.student-auth-card .auth-message {
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 8px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+  .student-auth-container {
+    padding: 15px;
+  }
+
+  .student-auth-card {
+    padding: 30px 22px;
+  }
+
+  .student-auth-card h2 {
+    font-size: 23px;
+  }
+}
+
+/* STUDENT DASHBOARD */
+
+.student-dashboard {
+  min-height: 100vh;
+  background: #f4f6fc;
+}
+
+.student-dashboard-nav {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.student-dashboard-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4f46e5;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.student-logout-btn {
+  padding: 11px 24px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.student-logout-btn:hover {
+  background: #3730a3;
+}
+
+.student-dashboard-content {
+  min-height: calc(100vh - 75px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.student-welcome-card {
+  width: 100%;
+  max-width: 600px;
+  padding: 55px 40px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.08);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.student-welcome-card > svg {
+  color: #4f46e5;
+  margin-bottom: 20px;
+}
+
+.student-dashboard-tag {
+  display: block;
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.student-welcome-card h1 {
+  color: #172554;
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.student-welcome-card > p {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.student-account-info {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.student-account-info span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.student-account-info strong {
+  color: #172554;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.student-login-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 25px;
+  padding: 10px 16px;
+  background: #ecfdf5;
+  color: #047857;
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10b981;
+}
+
+@media (max-width: 600px) {
+  .student-dashboard-nav {
+    padding: 0 18px;
+  }
+
+  .student-dashboard-logo {
+    font-size: 17px;
+  }
+
+  .student-welcome-card {
+    padding: 40px 22px;
+  }
+
+  .student-welcome-card h1 {
+    font-size: 25px;
+  }
+}
+
+/* =================================
+   STUDENT DASHBOARD - MAIN DESIGN
+================================= */
+
+.student-dashboard {
+  min-height: 100vh;
+  background: #f4f6fc;
+  color: #172554;
+}
+
+.student-dashboard-nav {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.student-dashboard-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #4f46e5;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.student-logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.student-dashboard-content {
+  min-height: calc(100vh - 75px);
+  display: block;
+  padding: 45px 7%;
+  box-sizing: border-box;
+}
+
+.student-dashboard-main {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.student-dashboard-heading {
+  margin-bottom: 30px;
+}
+
+.student-dashboard-heading > span {
+  color: #4f46e5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.student-dashboard-heading h1 {
+  margin: 10px 0;
+  font-size: 34px;
+  color: #172554;
+}
+
+.student-dashboard-heading p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+/* FORM AND CONTRIBUTION CARDS */
+
+.contribution-form-card {
+  background: #ffffff;
+  padding: 30px;
+  margin-bottom: 28px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+}
+
+.dashboard-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.dashboard-card-heading > svg {
+  color: #4f46e5;
+  flex-shrink: 0;
+}
+
+.dashboard-card-heading h2 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: #172554;
+}
+
+.dashboard-card-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* FORM GRID */
+
+.contribution-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-field label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  height: 47px;
+  padding: 0 13px;
+  border: 1px solid #dbe1ea;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+  border-color: #4f46e5;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.08);
+}
+
+.form-field input:disabled {
+  background: #eef2ff;
+  color: #64748b;
+}
+
+.form-field input[type="file"] {
+  height: auto;
+  padding: 12px;
+}
+
+.form-field small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+.contribution-submit-btn {
+  min-height: 49px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  border: none;
+  border-radius: 9px;
+  background: #4f46e5;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contribution-submit-btn:hover {
+  background: #3730a3;
+}
+
+.contribution-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.contribution-message {
+  padding: 13px;
+  border-radius: 8px;
+  background: #eef2ff;
+  color: #3730a3;
+  font-size: 14px;
+}
+
+/* CONTRIBUTION HISTORY */
+
+.student-submissions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.student-submission-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 11px;
+}
+
+.student-submission-item > svg {
+  color: #4f46e5;
+  flex-shrink: 0;
+}
+
+.submission-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.submission-info h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.submission-info p,
+.submission-info small {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.submission-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.submission-status.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.submission-status.approved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.submission-status.rejected {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.empty-submissions {
+  text-align: center;
+  padding: 40px 15px;
+  color: #64748b;
+}
+
+.empty-submissions svg {
+  color: #94a3b8;
+}
+
+.empty-submissions h3 {
+  color: #334155;
+  margin-bottom: 8px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+  .student-dashboard-nav {
+    padding: 0 18px;
+  }
+
+  .student-dashboard-logo {
+    font-size: 16px;
+  }
+
+  .student-dashboard-content {
+    padding: 30px 15px;
+  }
+
+  .contribution-form-card {
+    padding: 22px 17px;
+  }
+
+  .contribution-form {
+    grid-template-columns: 1fr;
+  }
+
+  .full-width {
+    grid-column: auto;
+  }
+
+  .student-dashboard-heading h1 {
+    font-size: 27px;
+  }
+
+  .student-submission-item {
+    flex-wrap: wrap;
+  }
+
+  .submission-status {
+    margin-left: 40px;
+  }
+}
+
+
+/* ==========================================
+   PROFESSIONAL ADMIN DASHBOARD
+========================================== */
+
+.admin-dashboard {
+  min-height: 100vh;
+  padding: 35px 5%;
+  background: #ffffff !important;
+  color: #1e293b;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Dashboard header */
+
+.admin-dashboard > h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #142d4e;
+  margin: 0 0 8px;
+}
+
+.admin-dashboard > p {
+  color: #64748b;
+  font-size: 14px;
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.admin-dashboard > button {
+  float: right;
+  background: #ffffff;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* Section headings */
+
+.admin-dashboard h2 {
+  font-size: 22px;
+  color: #142d4e;
+  font-weight: 700;
+  margin: 30px 0 20px;
+}
+
+.admin-dashboard h3 {
+  font-size: 18px;
+  color: #1d4ed8;
+  margin-bottom: 15px;
+}
+
+.admin-dashboard hr {
+  border: 0;
+  height: 1px;
+  background: #e2e8f0;
+  margin: 38px 0;
+}
+
+/* Forms */
+
+.admin-dashboard form {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 28px;
+  max-width: 850px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+}
+
+.admin-dashboard label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #334155;
+  margin-top: 8px;
+}
+
+.admin-dashboard input,
+.admin-dashboard select,
+.admin-dashboard textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dbe3ed;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.admin-dashboard input:focus,
+.admin-dashboard select:focus,
+.admin-dashboard textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Buttons */
+
+.admin-dashboard button {
+  padding: 11px 18px;
+  border-radius: 8px;
+  border: 1px solid #1d4ed8;
+  background: #1d4ed8;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.admin-dashboard button:hover {
+  background: #153eaa;
+  border-color: #153eaa;
+  transform: translateY(-1px);
+}
+
+.admin-dashboard button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Cards layout */
+
+.papers-management-list,
+.notes-management-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 22px;
+  margin-top: 20px;
+}
+
+/* Individual cards */
+
+.papers-management-card,
+.notes-management-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  padding: 23px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+  transition: 0.25s;
+}
+
+.papers-management-card:hover,
+.notes-management-card:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.08);
+}
+
+.papers-management-card p,
+.notes-management-card p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 10px 0;
+}
+
+.papers-management-card strong,
+.notes-management-card strong {
+  color: #334155;
+}
+
+/* Card buttons */
+
+.papers-management-card button,
+.notes-management-card button {
+  margin-top: 12px;
+  margin-right: 8px;
+}
+
+.papers-management-card button:last-child {
+  background: #ffffff;
+  color: #dc2626;
+  border-color: #fecaca;
+}
+
+.papers-management-card button:last-child:hover {
+  background: #fef2f2;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN
+========================================== */
+
+@media (max-width: 768px) {
+  .admin-dashboard {
+    padding: 22px 16px;
+  }
+
+  .admin-dashboard > h1 {
+    font-size: 24px;
+  }
+
+  .admin-dashboard > button {
+    float: none;
+    margin: 10px 0;
+  }
+
+  .admin-dashboard form {
+    padding: 18px;
+  }
+
+  .papers-management-list,
+  .notes-management-list {
+    grid-template-columns: 1fr;
+  }
+}
