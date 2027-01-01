@@ -24,6 +24,8 @@ const [showAdminLogin, setShowAdminLogin] = useState(false);
  const [studentUser, setStudentUser] = useState(null);
 const [showStudentAuth, setShowStudentAuth] = useState(false);
 const [authChecking, setAuthChecking] = useState(true);
+// Website visitor counter
+const [totalVisits, setTotalVisits] = useState(null);
 // Restore login session after page refresh
 useEffect(() => {
   const restoreSession = async () => {
@@ -140,6 +142,41 @@ useEffect(() => {
   };
 
   fetchCourses();
+}, []);
+// Track website visits and fetch total count
+useEffect(() => {
+  let isMounted = true;
+
+  const trackVisit = async () => {
+    const visitKey = "abes_pyq_hub_visit_counted";
+
+    // Count only once per browser tab session
+    if (!sessionStorage.getItem(visitKey)) {
+      sessionStorage.setItem(visitKey, "true");
+
+      const { error } = await supabase.rpc("register_site_visit");
+
+      if (error) {
+        console.error("Visitor tracking error:", error.message);
+        sessionStorage.removeItem(visitKey);
+      }
+    }
+
+    // Fetch total visitors
+    const { data, error } = await supabase.rpc("get_site_visits");
+
+    if (error) {
+      console.error("Visitor count error:", error.message);
+    } else if (isMounted) {
+      setTotalVisits(data ?? 0);
+    }
+  };
+
+  trackVisit();
+
+  return () => {
+    isMounted = false;
+  };
 }, []);
 
   const [search, setSearch] = useState("");
@@ -329,6 +366,19 @@ if (showStudentAuth) {
 
       {/* HERO */}
       <section className="hero" id="home">
+        <div className="visitor-counter">
+  <span>👥</span>
+
+  <div>
+    <strong>
+      {totalVisits === null
+        ? "Loading..."
+        : totalVisits.toLocaleString("en-IN")}
+    </strong>
+
+    <p>Total Website Visits</p>
+  </div>
+</div>
         <div className="hero-content">
 
           <span className="tag">YOUR ACADEMIC RESOURCE</span>

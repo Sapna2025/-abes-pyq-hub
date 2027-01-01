@@ -1398,3 +1398,31 @@ footer p {
     grid-template-columns: 1fr;
   }
 }
+.visitor-counter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: fit-content;
+  margin: 20px auto;
+  padding: 12px 24px;
+  background: #ffffff;
+  border: 1px solid #dbe5f1;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  color: #123b70;
+}
+
+.visitor-counter > span {
+  font-size: 27px;
+}
+
+.visitor-counter strong {
+  font-size: 22px;
+  display: block;
+}
+
+.visitor-counter p {
+  margin: 2px 0 0;
+  font-size: 12px;
+}
