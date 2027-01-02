@@ -723,12 +723,24 @@ function AdminDashboard({ user }) {
 
             <label>Academic Year</label>
 
-            <input
-              value={academicYear}
-              onChange={(e) => setAcademicYear(e.target.value)}
-              placeholder="e.g. 2025-2026"
-              required
-            />
+<select
+  value={academicYear}
+  onChange={(e) => setAcademicYear(e.target.value)}
+  required
+>
+  <option value="">Select Academic Year</option>
+
+  {Array.from({ length: 10 }, (_, index) => {
+    const startYear = 2025 + index;
+    const year = `${startYear}-${startYear + 1}`;
+
+    return (
+      <option key={year} value={year}>
+        {year}
+      </option>
+    );
+  })}
+</select>
 
             <label>Exam Type</label>
 

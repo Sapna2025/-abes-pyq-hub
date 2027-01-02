@@ -182,6 +182,7 @@ useEffect(() => {
   const [search, setSearch] = useState("");
   const [selectedBranch, setSelectedBranch] = useState("All");
   const [selectedSemester, setSelectedSemester] = useState("All");
+  const [selectedAcademicYear, setSelectedAcademicYear] = useState("All");
   const [menuOpen, setMenuOpen] = useState(false);
   const [papers, setPapers] = useState([]);
 const [papersLoading, setPapersLoading] = useState(true);
@@ -195,14 +196,10 @@ const [notesSemester, setNotesSemester] = useState("All");
 
 // Available courses
 const [availableCourses, setAvailableCourses] = useState([]);
-  const branches = [
-    { name: "Computer Science", code: "CSE" },
-    { name: "CSE - AI & ML", code: "CSE-AIML" },
-    { name: "Information Technology", code: "IT" },
-    { name: "Electronics & Communication", code: "ECE" },
-    { name: "Electrical Engineering", code: "EE" },
-    { name: "Mechanical Engineering", code: "ME" }
-  ];
+  const branches = availableCourses.map((course) => ({
+  name: course.course_name,
+  code: course.course_code
+}));
 
   
 
@@ -217,12 +214,21 @@ const filteredPapers = papers.filter((paper) => {
     selectedSemester === "All" ||
     Number(paper.semester) === Number(selectedSemester);
 
+  const matchesAcademicYear =
+    selectedAcademicYear === "All" ||
+    paper.academic_year === selectedAcademicYear;
+
   const matchesSearch =
     paper.subject_name
       .toLowerCase()
       .includes(search.toLowerCase());
 
-  return matchesBranch && matchesSemester && matchesSearch;
+  return (
+    matchesBranch &&
+    matchesSemester &&
+    matchesAcademicYear &&
+    matchesSearch
+  );
 });
 
 
@@ -299,6 +305,7 @@ if (showAdminLogin) {
         setAdminUser(user);
         setShowAdminLogin(false);
       }}
+      onBack={() => setShowAdminLogin(false)}
     />
   );
 }
@@ -328,6 +335,7 @@ if (showStudentAuth) {
         setStudentUser(user);
         setShowStudentAuth(false);
       }}
+      onBack={() => setShowStudentAuth(false)}
     />
   );
 }
@@ -337,9 +345,9 @@ if (showStudentAuth) {
       {/* NAVBAR */}
       <nav className="navbar">
         <a href="#home" className="logo">
-          <GraduationCap size={30} />
-          <span>ABES PYQ HUB</span>
-        </a>
+  <img src="/abes-logo.webp" alt="ABES Engineering College Logo" />
+  <span>ABES PYQ HUB</span>
+</a>
 
         <button
           className="menu-toggle"
@@ -499,12 +507,34 @@ if (showStudentAuth) {
               ))}
             </select>
           </div>
+          <div className="filter-group">
+  <label>Academic Year</label>
+
+  <select
+    value={selectedAcademicYear}
+    onChange={(e) => setSelectedAcademicYear(e.target.value)}
+  >
+    <option value="All">All Academic Years</option>
+
+    {Array.from({ length: 10 }, (_, index) => {
+      const startYear = 2025 + index;
+      const year = `${startYear}-${startYear + 1}`;
+
+      return (
+        <option key={year} value={year}>
+          {year}
+        </option>
+      );
+    })}
+  </select>
+</div>
 
           <button
             className="reset-btn"
             onClick={() => {
               setSelectedBranch("All");
               setSelectedSemester("All");
+              setSelectedAcademicYear("All");
               setSearch("");
             }}
           >

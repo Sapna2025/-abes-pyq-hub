@@ -1,8 +1,8 @@
-
 import { useState } from "react";
 import { supabase } from "../lib/supabase";
+import { ArrowLeft } from "lucide-react";
 
-function AdminLogin({ onLogin }) {
+function AdminLogin({ onLogin, onBack }) {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -43,6 +43,15 @@ function AdminLogin({ onLogin }) {
 
   return (
     <div className="admin-login">
+      <button
+        type="button"
+        className="back-home-btn"
+        onClick={onBack}
+      >
+        <ArrowLeft size={18} />
+        Back to Homepage
+      </button>
+
       <form onSubmit={handleLogin}>
         <h2>Admin Login</h2>
 
